@@ -1,26 +1,30 @@
 class Solution {
     public int pivotIndex(int[] nums) {
-        
-        int n = nums.length;
 
-        int[] prefix = new int[n];
-        int[] suffix = new int[n];
+        // Array ke saare elements ka total sum nikaalo
+        int totalSum = 0;
 
-        prefix[0] =  0 ;
-        
-        for( int i = 1; i <nums.length; i++){
-            prefix[i] = prefix[i - 1] + nums[i - 1];
+        for(int num : nums){
+            totalSum += num;
         }
 
-        suffix[n - 1] = 0;
-        for(int j = n - 2; j >= 0; j--){
-            suffix[j] = suffix[ j + 1] + nums[j + 1];
-        }
+        //Left side ka sum maintain karenge
+        int leftSum = 0;
 
-        for(int i = 0; i < n; i++){
-            if(prefix[i] == suffix[i]){
+        //Har index ko pivot maan kar check karenge
+        for(int i = 0; i < nums.length; i++){
+
+            // Right sum = Total sum - Left sum - Pivot element
+            int rightSum = totalSum - leftSum - nums[i];
+
+            // Check equal element, then return index
+            if(leftSum == rightSum){
                 return i;
             }
+
+            // Current pivot ko left sum mein add karenge
+            // Taaki next index ke liye left update kare
+            leftSum += nums[i];
         }
         return -1;
     }
