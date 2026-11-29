@@ -1,38 +1,27 @@
 class Solution {
     public int pivotIndex(int[] nums) {
-        for (int i = 0; i < nums.length; i++) {
+        
+        int n = nums.length;
 
-            // i ko pivot index maan kar check kar rahe hain
-            // Har baar i ek naya index hoga jahan pivot ho sakta hai
+        int[] prefix = new int[n];
+        int[] suffix = new int[n];
 
-            int rightsum = 0;
+        prefix[0] =  0 ;
+        
+        for( int i = 1; i <nums.length; i++){
+            prefix[i] = prefix[i - 1] + nums[i - 1];
+        }
 
-            // Pivot (i) ke agle index se array ke end tak jaayenge
-            // Taaki pivot ke right side ke sabhi elements ka sum nikaal sake
-            for (int j = i + 1; j < nums.length; j++) {
-                rightsum += nums[j];
-            }
+        suffix[n - 1] = 0;
+        for(int j = n - 2; j >= 0; j--){
+            suffix[j] = suffix[ j + 1] + nums[j + 1];
+        }
 
-            int leftsum = 0;
-
-            // Array ke start se pivot (i) se pehle tak jaayenge
-            // Taaki pivot ke left side ke sabhi elements ka sum nikaal sake
-            // k < i rakha hai, taaki pivot element left sum mein include na ho
-            for (int k = 0; k < i; k++) {
-                leftsum += nums[k];
-            }
-
-            // Check kar rahe hain ki pivot ke left aur right side ka sum equal hai ya nahi
-            if (leftsum == rightsum) {
-
-                // Agar dono sum equal hain, toh pivot index mil gaya
-                // Isliye index i ko return kar denge
+        for(int i = 0; i < n; i++){
+            if(prefix[i] == suffix[i]){
                 return i;
             }
         }
-
-        // Agar poore array mein koi bhi pivot index nahi mila
-        // Toh -1 return karenge
         return -1;
     }
 }
