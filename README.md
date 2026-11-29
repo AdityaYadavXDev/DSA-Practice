@@ -20,6 +20,7 @@ DSA Practice code is here
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0704-binary-search) |
 | [0905-sort-array-by-parity](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0905-sort-array-by-parity) |
+| [1480-running-sum-of-1d-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -109,4 +110,8 @@ DSA Practice code is here
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
