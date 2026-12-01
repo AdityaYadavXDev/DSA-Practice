@@ -26,6 +26,7 @@ DSA Practice code is here
 | [0905-sort-array-by-parity](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0905-sort-array-by-parity) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1480-running-sum-of-1d-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1991-find-the-middle-index-in-array) |
 ## Two Pointers
 |  |
@@ -127,5 +128,6 @@ DSA Practice code is here
 | [0713-subarray-product-less-than-k](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1991-find-the-middle-index-in-array) |
 <!---LeetCode Topics End-->
