@@ -24,6 +24,7 @@ DSA Practice code is here
 | [0704-binary-search](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0724-find-pivot-index) |
+| [0875-koko-eating-bananas](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0875-koko-eating-bananas) |
 | [0905-sort-array-by-parity](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0905-sort-array-by-parity) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1480-running-sum-of-1d-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
@@ -80,6 +81,7 @@ DSA Practice code is here
 | [0374-guess-number-higher-or-lower](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0713-subarray-product-less-than-k) |
+| [0875-koko-eating-bananas](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0875-koko-eating-bananas) |
 ## Divide and Conquer
 |  |
 | ------- |
