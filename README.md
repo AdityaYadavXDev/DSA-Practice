@@ -101,6 +101,7 @@ DSA Practice code is here
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0058-length-of-last-word) |
 | [0387-first-unique-character-in-a-string](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0709-to-lower-case](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0709-to-lower-case) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
