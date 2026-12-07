@@ -101,6 +101,7 @@ DSA Practice code is here
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
+| [0709-to-lower-case](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0709-to-lower-case) |
 ## Queue
 |  |
 | ------- |
