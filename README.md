@@ -45,6 +45,7 @@ DSA Practice code is here
 | [0016-3sum-closest](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0016-3sum-closest) |
 | [0169-majority-element](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0905-sort-array-by-parity) |
@@ -64,6 +65,7 @@ DSA Practice code is here
 | [0202-happy-number](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0219-contains-duplicate-ii) |
+| [0242-valid-anagram](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
@@ -102,6 +104,7 @@ DSA Practice code is here
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0058-length-of-last-word) |
+| [0242-valid-anagram](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0709-to-lower-case](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0709-to-lower-case) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
