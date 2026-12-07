@@ -67,6 +67,7 @@ DSA Practice code is here
 | [0349-intersection-of-two-arrays](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -102,6 +103,7 @@ DSA Practice code is here
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0709-to-lower-case](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0709-to-lower-case) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Queue
 |  |
 | ------- |
