@@ -29,6 +29,7 @@ DSA Practice code is here
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1480-running-sum-of-1d-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
+| [1816-truncate-sentence](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1816-truncate-sentence) |
 | [1991-find-the-middle-index-in-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1991-find-the-middle-index-in-array) |
 ## Two Pointers
 |  |
@@ -108,6 +109,7 @@ DSA Practice code is here
 | [0242-valid-anagram](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0709-to-lower-case](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0709-to-lower-case) |
+| [1816-truncate-sentence](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1816-truncate-sentence) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Queue
 |  |
