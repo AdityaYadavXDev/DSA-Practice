@@ -10,8 +10,8 @@ class Solution {
         while (left <= right) {
 
             int mid = left + (right - left) / 2;
-
-            if (mid == 0) {
+            // check boundary, first index per unique element 
+            if (mid == 0) { //first unique ele present index 1
                 if (nums[0] != nums[1])
                     return nums[0];
 
@@ -19,26 +19,26 @@ class Solution {
                 continue;
             }
 
-            if (mid == n - 1) {
+            if (mid == n - 1) { //last index per unique element
                 if (nums[n - 1] != nums[n - 2])
                     return nums[mid];
 
                 right = mid - 1;
                 continue;
             }
-
+            // find single elemnt then return
             if (nums[mid - 1] != nums[mid] &&
                     nums[mid] != nums[mid + 1]) {
                 return nums[mid];
             }
 
-            if (mid % 2 == 0) {
+            if (mid % 2 == 0) { //even condition
                 if (nums[mid - 1] == nums[mid]) {
                     right = mid - 1;
                 } else {
                     left = mid + 1;
                 }
-            } else {
+            } else {    //odd condition check mid%2 !=0 then array length is odd one side
                 if (nums[mid - 1] == nums[mid]) {
                     left = mid + 1;
                 } else {
