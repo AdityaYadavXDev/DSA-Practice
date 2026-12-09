@@ -20,6 +20,7 @@ DSA Practice code is here
 | [0238-product-of-array-except-self](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0238-product-of-array-except-self) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0540-single-element-in-a-sorted-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0713-subarray-product-less-than-k) |
@@ -84,6 +85,7 @@ DSA Practice code is here
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0374-guess-number-higher-or-lower) |
+| [0540-single-element-in-a-sorted-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0713-subarray-product-less-than-k) |
 | [0875-koko-eating-bananas](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0875-koko-eating-bananas) |
