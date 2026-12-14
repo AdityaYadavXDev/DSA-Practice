@@ -1,27 +1,27 @@
 class Solution {
     public int longestConsecutive(int[] nums) {
 
-        HashSet < Integer> set = new HashSet<>();
+        HashSet<Integer> set = new HashSet<>();
 
         // we use For each loop to store vaule in hashset
-        for(int arr : nums){
+        for (int arr : nums) {
             set.add(arr);
         }
 
         int maxCount = 0;
         // find starting point in set because check next iteration is consecute
-        for(int arr : set){
+        for (int arr : set) {
 
-            if(!set.contains(arr - 1)){         //arr -1 is 0-1 = -1 is present in set or not 
-                
+            if (!set.contains(arr - 1)) { //arr -1 is 0-1 = -1 is present in set or not 
+
                 int count = 1;
-                int current = arr;  // get next vaule in set
+                int current = arr; // get next vaule in set
 
-                while(set.contains(current + 1)){
+                while (set.contains(current + 1)) {
                     count++;
                     current++;
                 }
-                maxCount = Math.max(maxCount,count);
+                maxCount = Math.max(maxCount, count);
             }
         }
         return maxCount;
@@ -34,5 +34,6 @@ class Solution {
         //     }
         // }
         // return count;
+
     }
 }
