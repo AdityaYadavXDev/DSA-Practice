@@ -35,6 +35,7 @@ DSA Practice code is here
 | [1732-find-the-highest-altitude](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
 | [1816-truncate-sentence](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1816-truncate-sentence) |
 | [1991-find-the-middle-index-in-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1991-find-the-middle-index-in-array) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -76,6 +77,7 @@ DSA Practice code is here
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -140,6 +142,7 @@ DSA Practice code is here
 | [0643-maximum-average-subarray-i](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0713-subarray-product-less-than-k) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Union-Find
 |  |
 | ------- |
