@@ -10,6 +10,7 @@ DSA Practice code is here
 | [0016-3sum-closest](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0016-3sum-closest) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0053-maximum-subarray](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0152-maximum-product-subarray) |
@@ -41,6 +42,7 @@ DSA Practice code is here
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
@@ -50,6 +52,7 @@ DSA Practice code is here
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0229-majority-element-ii) |
@@ -162,4 +165,12 @@ DSA Practice code is here
 | [1480-running-sum-of-1d-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/1991-find-the-middle-index-in-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AdityaYadavXDev/DSA-Practice/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
